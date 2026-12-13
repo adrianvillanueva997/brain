@@ -1,11 +1,12 @@
-FROM node:22-slim AS builder
-WORKDIR /usr/src/app
-COPY package.json .
-COPY package-lock.json* .
+# syntax=docker/dockerfile:1
+FROM node:22.24.0-bookworm-slim AS build
+WORKDIR /app
+COPY package.json package-lock.json ./
 RUN npm ci
-
-FROM node:22-slim
-WORKDIR /usr/src/app
-COPY --from=builder /usr/src/app/ /usr/src/app/
 COPY . .
-CMD ["npx", "quartz", "build", "--serve"]
+RUN npx quartz plugin install && npx quartz build
+
+FROM nginxinc/nginx-unprivileged:1.31.7-alpine AS runtime
+COPY nginx.conf /etc/nginx/conf.d/default.conf
+COPY --from=build /app/public /usr/share/nginx/html
+EXPOSE 8080
