@@ -1,5 +1,8 @@
 ---
 title: Adrian's Brain
+type: concept
+status: growing
+tags: [index]
 ---
 
 This is my working memory: things I am learning, building, and trying to understand.
@@ -18,7 +21,7 @@ This is my working memory: things I am learning, building, and trying to underst
 
 ## Knowledge
 
-1. [[emulators/chip8|CHIP 8 notes and references]]
+1. [[learning/chip8/reference/chip8-machine|CHIP-8 machine reference]]
 
 ## Projects
 

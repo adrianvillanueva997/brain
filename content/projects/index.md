@@ -11,7 +11,7 @@ Concrete outcomes with a current status, next action, and a clear finish line.
 
 ## Current projects
 
-No project notes have been organized here yet.
+- [[projects/forgejo-hosting|Forgejo hosting plan]] — proposed architecture; not deployed or tested.
 
 ## Rule
 

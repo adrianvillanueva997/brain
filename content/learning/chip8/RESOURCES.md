@@ -1,3 +1,10 @@
+---
+title: CHIP-8 Rust Emulator Resources
+type: resource
+status: growing
+tags: [chip8, learning]
+---
+
 # CHIP-8 Rust Emulator Resources
 
 ## Knowledge
