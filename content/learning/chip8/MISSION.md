@@ -1,5 +1,5 @@
 ---
-title: Mission: Build and Understand a CHIP-8 Emulator in Rust
+title: "Mission: Build and Understand a CHIP-8 Emulator in Rust"
 type: project
 status: growing
 tags: [chip8, learning]
