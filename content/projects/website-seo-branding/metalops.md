@@ -144,3 +144,210 @@ Illustrative visual palette in the summary is optional. Consider restrained indu
 - [ ] Days 61–90: review GSC and engagement; add topic hubs only if justified, improve CI and verify regression budgets.
 
 Brand growth is an outcome of engineering work and distribution. More content is not a substitute for evidence.
+
+## Expanded implementation report — full page-by-page plan
+
+Objective: establish technical authority, organic discovery and returning readers. Retain the independent brand and tagline. Avoid redesigning instead of producing original engineering work. The earlier scorecard and evidence above are historical; a new public retrieval during this follow-up returned a ten-month-old homepage snapshot and the About request failed. It cannot establish the current deployment. The old navigation exposed blog, tags, archive, bookmarks, now, reading, talks, uses and about; check which routes still exist before applying recommendations.
+
+### 1. Homepage — P1
+
+Proposed copy:
+
+> MetalOps — Independent infrastructure engineering
+>
+> From bare metal to distributed systems.
+>
+> Technical deep dives, reproducible experiments and practical research on infrastructure, reliability and systems engineering.
+>
+> Build. Measure. Break. Understand.
+
+Brand methodology: Build systems to understand their implementation; Measure with objective evidence; Break in controlled environments to learn failure and recovery; Understand mechanisms, limitations and trade-offs. Primary links: Explore writing and About MetalOps. Suggested hierarchy: concise introduction, one substantial featured article, curated topics and recent writing, RSS/newsletter/GitHub.
+
+- [ ] Retain the existing tagline.
+- [ ] Clarify what MetalOps publishes.
+- [ ] Feature the strongest technical articles.
+- [ ] Display recent publications.
+- [ ] Introduce curated engineering topics.
+- [ ] Make RSS and newsletter discovery straightforward.
+- [ ] Link to About and author identity.
+- [ ] Validate desktop and mobile hierarchy.
+- [ ] Optimize homepage metadata.
+
+### 2. Blog and archive — P1
+
+- [ ] Provide a complete chronological article index.
+- [ ] Display titles, descriptions, topics and publication dates.
+- [ ] Distinguish tutorials, research, experiments and engineering notes.
+- [ ] Add search when the content library warrants it.
+- [ ] Implement meaningful topic filtering.
+- [ ] Ensure pagination is crawlable.
+- [ ] Prevent duplicate archive and filter pages.
+- [ ] Maintain stable article URLs.
+
+### 3. Article pages — P1
+
+Previous sample exposed TOC, code, date, reading time, author and diagrams. Preserve these strengths.
+
+- [ ] Add contextual related articles.
+- [ ] Validate titles, descriptions and canonical URLs.
+- [ ] Display actual author and publication information.
+- [ ] Support meaningful last-updated dates.
+- [ ] Preserve readable code blocks and syntax highlighting.
+- [ ] Ensure architecture diagrams work on mobile.
+- [ ] Provide direct links to source code and references.
+- [ ] Introduce reproducibility sections for experiments.
+- [ ] Add corrections and limitations sections where appropriate.
+- [ ] Generate article-specific social sharing images.
+- [ ] Provide an unobtrusive RSS or newsletter CTA.
+- [ ] Review existing articles for technical accuracy.
+
+Research article template: abstract, background, hypothesis, environment (hardware, versions, configuration), implementation, experiment methodology, results, failure modes, trade-offs, limitations, reproduction and primary references. Adapt to content type; do not make simple tutorials unnecessarily complex. Review PostgreSQL SSL article against official docs as noted above.
+
+### 4. About and author — P1
+
+Proposed copy: “MetalOps is an independent engineering publication exploring how infrastructure and software systems behave in practice. Through technical deep dives, reproducible experiments and hands-on implementation, it investigates reliability, distributed systems, data infrastructure and systems engineering.”
+
+- [ ] Explain MetalOps' purpose and engineering philosophy.
+- [ ] Clearly define its intended audience.
+- [ ] Describe the Build–Measure–Break–Understand methodology.
+- [ ] Link to the author's personal website and GitHub.
+- [ ] Explain the relationship with independent engineering projects.
+- [ ] Add a short editorial and corrections policy.
+- [ ] Implement accurate publisher and author metadata.
+
+### 5. Topics — P2
+
+- [ ] Define a controlled topic taxonomy.
+- [ ] Consolidate synonymous tags.
+- [ ] Add introductory descriptions to substantive topic pages.
+- [ ] Create useful links between related articles.
+- [ ] Keep empty and low-value archives out of the sitemap.
+- [ ] Introduce topic hubs only when enough original content exists.
+
+### 6. Research and projects — P2
+
+- [ ] Create an experiment report template.
+- [ ] Define a consistent benchmark methodology.
+- [ ] Link research to reproducible configurations and source code.
+- [ ] Document environment, versions and test conditions.
+- [ ] Publish limitations and unsuccessful experiments.
+- [ ] Introduce a research index once several reports exist.
+- [ ] Link public projects to related articles.
+
+### 7. Distribution — P1/P2
+
+- [ ] Validate RSS feed and stable article identifiers.
+- [ ] Improve newsletter subscription visibility.
+- [ ] Test subscription and unsubscribe flows.
+- [ ] Create branded social sharing templates.
+- [ ] Distribute substantial articles through relevant engineering communities.
+- [ ] Track referrals without unnecessary personal tracking.
+
+### 8. Technical SEO
+
+- [ ] Verify robots.txt.
+- [ ] Validate XML sitemap.
+- [ ] Configure Google Search Console.
+- [ ] Configure Bing Webmaster Tools if useful.
+- [ ] Verify canonical domain and redirects.
+- [ ] Validate canonical URLs for every indexable page.
+- [ ] Check raw HTML rendering.
+- [ ] Centralize metadata generation.
+- [ ] Implement WebSite structured data.
+- [ ] Implement BlogPosting structured data.
+- [ ] Implement consistent Person author identifiers.
+- [ ] Implement BreadcrumbList where applicable.
+- [ ] Validate structured data.
+- [ ] Check internal and external links.
+- [ ] Optimize image accessibility and delivery.
+- [ ] Validate heading hierarchy and semantic HTML.
+- [ ] Measure Core Web Vitals.
+- [ ] Add automated SEO regression checks.
+
+Candidate page titles (not claims of missing metadata): Home — MetalOps — Infrastructure & Systems Engineering; Blog — Infrastructure Engineering Articles — MetalOps; About — About MetalOps — Independent Engineering Research; Research — Engineering Research & Experiments — MetalOps; Projects — Engineering Projects & Open Source — MetalOps; Article — Article Title — MetalOps; Topic — Topic Name — MetalOps; Archive — Article Archive — MetalOps.
+
+Homepage description: Independent technical research and practical engineering articles on distributed systems, infrastructure, data platforms, reliability and systems programming.
+
+Use WebSite for website identity, Person for actual author, BlogPosting and suitable TechArticle types for articles, BreadcrumbList for actual breadcrumbs, SoftwareSourceCode for suitable open-source pages, Dataset only for real published datasets. Example partial JSON-LD (complete with actual URL, dates, images and applicable properties):
+
+~~~json
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Actual article title",
+  "author": {
+    "@type": "Person",
+    "@id": "https://adrianvillanueva.com/#person",
+    "name": "Adrian Villanueva Martinez",
+    "url": "https://adrianvillanueva.com/"
+  },
+  "isPartOf": {
+    "@id": "https://metalops.dev/#website"
+  }
+}
+~~~
+
+### 9. Brand system
+
+- [ ] Standardize logo and wordmark usage.
+- [ ] Create recognizable favicon variants.
+- [ ] Define brand color tokens.
+- [ ] Define editorial typography and spacing.
+- [ ] Standardize article cards and topic labels.
+- [ ] Design architecture diagram conventions.
+- [ ] Create benchmark chart conventions.
+- [ ] Support readable light and dark themes.
+- [ ] Create consistent social sharing templates.
+- [ ] Verify accessibility and contrast.
+
+Optional palette: carbon #101416, steel #25332e, signal #8da59b, text #e8ede9. Use monospace selectively for technical accents, not necessarily all body copy. Social cards: 1200×630, MetalOps wordmark, title, topic and optional meaningful diagram; test overflow and contrast. Prefer accurate diagrams and plots to generic stock imagery.
+
+### 10. Editorial architecture and content roadmap
+
+Start with three core pillars: infrastructure/reliability, data infrastructure, distributed systems/systems engineering. Expand to AI infrastructure and embedded/edge only as actual experiments accumulate. Content formats: deep dive, build log, benchmark, failure report, practical guide, research note. One substantial article per month and one shorter note if capacity allows; quality over cadence. Candidate backlog:
+
+| Sequence | Topic | Original evidence |
+| --- | --- | --- |
+| 1 | PostgreSQL backup and restore | Restore duration, workload, verification, RPO/RTO assumptions |
+| 2 | Reproducible NixOS VPS | Config, upgrade and rollback tests |
+| 3 | Self-hosted service observability | Metrics, logs, alerts, measured overhead |
+| 4 | Rust storage engine | WAL and recovery tests, benchmark methodology |
+| 5 | MQTT vs NATS on edge | Latency, throughput, reconnect behavior |
+| 6 | Distributed key-value store | Replication and partition experiments |
+| 7 | Embedded inference | Memory, latency, model accuracy |
+| 8 | Infrastructure disaster recovery | Failure injection and tested recovery procedures |
+
+These are candidate topics, not verified search volumes. Validate reader questions using GSC, search results, official docs and community discussion. Build article clusters around existing work, with relevant internal links. Never publish confidential employer material or invent benchmarks. Publish code and configurations where appropriate after checking secrets and licenses.
+
+### 11. Competitive references and audience growth
+
+Study [Brendan Gregg](https://www.brendangregg.com/) for performance methodology, [Julia Evans](https://jvns.ca/) for approachable technical explanations, [Jepsen](https://jepsen.io/) for failure-oriented research, [The Morning Paper archive](https://blog.acolyer.org/) for research explanation, and [InfoQ](https://www.infoq.com/) for engineering coverage. These are illustrative editorial references, not a verified traffic or competitor audit. Differentiate through first-hand experiments and reproducible evidence rather than copying their content.
+
+Distribute original articles through relevant engineering communities (e.g. Hacker News, Lobsters where eligible, Reddit communities with self-promotion rules, LinkedIn, GitHub README links). Adapt each post to the community and engage with feedback; no spam, paid links or fake engagement. Offer RSS first; newsletter optional and consent-aware. Seek genuine citations via useful original resources.
+
+Potential later free tools: recovery-time/RPO planning worksheet, storage capacity calculator, benchmark results explorer, configuration examples. Validate demand, correctness and upkeep before building; do not generate thin SEO pages or pursue monetization prematurely.
+
+### 12. Measurement and continuous maintenance
+
+Track indexed canonical articles, organic clicks/impressions, branded vs non-branded searches, article landing pages, internal discovery, returning readers, subscriptions and referrals where privacy permits. Establish actual baseline; compare equivalent periods and annotate releases. No invented targets or traffic promises. For field Core Web Vitals p75 aim for LCP <= 2.5s, INP <= 200ms and CLS <= 0.1 where sufficient data exists. Use lab tests as regression signals, not substitutes for field data. Review monthly; run metadata/sitemap/link/schema/accessibility checks in CI.
+
+### 13. Ecosystem integration
+
+Personal site owns professional identity; MetalOps owns canonical technical articles; Brain owns learning notes; Liruma and GitHub own experiments and source code. Flow: learning question -> experiment -> source and measured evidence -> MetalOps article -> concise personal site reference. Keep distinct purposes and link naturally. Avoid duplicate publication. No employer-confidential information.
+
+### 14. Implementation roadmap
+
+| Period | Illustrative effort | Deliverable |
+| --- | --- | --- |
+| Week 1 | 3–5 hours | Verify current deployment, crawl/index baseline, metadata, links and article accuracy |
+| Week 2 | 3–6 hours | Metadata engine, author schema, homepage copy, brand assets, RSS |
+| Weeks 3–4 | 6–10 hours | Article template, related links, experiment template, social previews, first research plan |
+| Month 2 | Depends on experiment | Publish first reproducible study, link code and personal site, distribute, measure |
+| Month 3 | Ongoing | Second study, review search/reader data, add useful hubs only if justified, CI |
+| Months 4–6 | Ongoing | Grow coherent article clusters, consider useful tools and newsletter only if demand exists |
+
+Five priorities: protect search visibility; preserve the brand and sharpen copy; improve article templates and credibility; publish reproducible research; connect the engineering ecosystem. The 83 checkboxes in sections 1–9 are the detailed execution checklist; use the earlier MO backlog for acceptance criteria and the shared engineering note for regression tests. No tasks are assumed complete.
+
+Additional route maintenance: if bookmarks, reading, now, talks and uses still exist, keep them useful and current; avoid indexing empty pages, validate external links, and separate personal-only notes from publication identity without breaking historical routes.
+
+Limitations: expanded from prior Marketing Skills audit, not a new raw HTML/source/visual audit. A fresh retrieval attempt returned stale content. No current SEO metrics, keyword volumes, backlink data or verified performance. All copy, design and effort estimates are proposals. Sources: [MetalOps](https://metalops.dev/), [Marketing Skills](https://github.com/coreyhaines31/marketingskills), official PostgreSQL references above and [[projects/website-seo-branding/seo-engineering|shared SEO engineering checklist]].
