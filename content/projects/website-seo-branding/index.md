@@ -16,6 +16,8 @@ Review dated 2026-12-14. Goal: improve organic discoverability, recognizable ide
 - [[projects/website-seo-branding/personal-site|Personal website audit and roadmap]] — professional identity.
 - [[projects/website-seo-branding/seo-engineering|Shared SEO engineering checklist]] — reusable implementation and verification.
 
+- [[projects/website-seo-branding/engineering-ecosystem|Personal engineering ecosystem and long-term strategy]] — brand responsibilities, publishing standards, asset protection and five-year direction.
+
 ## Next actions
 
 - [ ] Capture current deployment versions and Search Console baselines for each domain.
