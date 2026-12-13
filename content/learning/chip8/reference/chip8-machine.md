@@ -53,3 +53,32 @@ For `0xABCD`:
 | `NNN` | `0xBCD` | 12-bit address |
 
 See [[../lessons/0001-machine-model-and-fetch|Lesson 01 — The machine model and fetch]] for the first worked trace.
+
+## Keyboard
+
+The keyboard only contains 16 entries
+
+### Regular Keyboard
+
+| 1| 2 | 3 | 4 |
+| --------------- | --------------- | --------------- | --------------- |
+| Q | W | E | R |
+| A| S | D | F |
+| Z| X | C | V |
+
+### Chip-8
+
+| 1| 2 | 3 | C |
+| --------------- | --------------- | --------------- | --------------- |
+| 4 | 5 | 6 | D|
+| 7| 8 | 9 | E |
+| A| 0 | B | F |
+
+
+## Further reading
+
+- [Cowgod's CHIP-8 technical reference](http://devernay.free.fr/hacks/chip8/C8TECH10.HTM#2.2)
+- [CaffeineViking specification notes](https://github.com/CaffeineViking/chip-8/blob/master/doc/specification.md)
+- [Aquova emulator guide](https://aquova.net/emudev/chip8/)
+
+Historical implementations vary; compare opcode quirks against multiple references.

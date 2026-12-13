@@ -11,7 +11,7 @@ Durable explanations, references, and concepts that are useful beyond one active
 
 ## Areas
 
-1. [[../emulators/chip8|CHIP 8 notes and references]]
+1. [[learning/chip8/reference/chip8-machine|CHIP-8 machine reference]]
 
 ## Rule
 

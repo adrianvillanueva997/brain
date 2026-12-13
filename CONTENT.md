@@ -38,3 +38,11 @@ This connects to [[another-note]] and [[japanese/grammar/wa-desu]].
 ```
 
 Prefer links to duplicate explanations. Add a `See also` section when a note has several important neighbors.
+
+## Maintenance and learning
+
+Use lowercase kebab-case filenames and `index.md` for new navigation pages. Existing entry points may be retained to avoid broken links. Number sequential lessons; special course documents may use uppercase names. Use `templates/study.md` for study sessions. Separate proposed exercises from actual evidence of understanding; never infer mastery from note creation.
+
+Prefer a single canonical explanation and link to it from courses or projects. Keep useful historical context when consolidating notes. Check affected indexes and wikilink targets; use plain text for terms without notes unless an intentionally unresolved link is useful. Use explicit paths when names are ambiguous. Cite credible references for technical claims and mark uncertain or untested proposals.
+
+For agent contributions, see [AGENTS.md](AGENTS.md). Public inbox notes are not private capture; never commit sensitive information, even if excluded from Quartz.
