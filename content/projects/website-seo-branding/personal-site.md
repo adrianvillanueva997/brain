@@ -72,3 +72,98 @@ Days 1–14: indexing, link health and stale project references. Days 15–30: h
 Metrics: branded search impressions/clicks, index coverage, project and writing discovery, contact link usage where appropriate. Prioritize credibility over traffic volume.
 
 See [[projects/website-seo-branding/metalops|MetalOps audit]] and [[projects/website-seo-branding/seo-engineering|Shared SEO engineering checklist]].
+
+## Detailed report — original assessment
+
+Historical qualitative scores out of ten: clarity 8, homepage copy 7.5, personality 9, architecture 9, professional credibility 6.5, portfolio depth 6, MetalOps connection 9, contact discoverability 8.5; overall about 7.9. Not measured SEO or career outcomes.
+
+### Product-marketing context
+
+| Field | Proposal |
+| --- | --- |
+| Category | Software and infrastructure engineer |
+| Specialization | Data platforms, distributed systems, developer tooling |
+| Audience | Engineers, technical leaders, recruiters, collaborators |
+| Differentiator | Hands-on platform ownership and systems experimentation |
+| Personality | Thoughtful, independent, technically curious |
+| Objective | Professional reputation |
+| Conversion | Relevant professional contact and collaboration |
+
+Current homepage copy from the previous snapshot: “I build data infrastructure, tools for engineers, and systems.” Recommended copy in the checklist is more specific; alternative: “Software engineer working on data infrastructure, distributed systems, and developer platforms.” Retain minimalist personality rather than generic corporate claims.
+
+### Candidate titles for every primary page
+
+| Page | Suggested title |
+| --- | --- |
+| Home | Adrian Villanueva — Software & Data Platform Engineer |
+| About | About Adrian Villanueva — Software Engineer |
+| Work | Engineering Projects — Adrian Villanueva |
+| Writing | Technical Writing & MetalOps — Adrian Villanueva |
+| Résumé | Adrian Villanueva — Software Engineer Résumé |
+| Now | What I'm Working On — Adrian Villanueva |
+| Contact | Contact Adrian Villanueva |
+
+Use factual descriptions unique to each page. Do not add keywords unrelated to visible content. Location in metadata is optional and should only be included if intentionally public.
+
+### Page evidence and improvements
+
+The About snapshot already expressed engineering judgment: understand the problem, prefer simple systems, care about developer experience and make decisions understandable. Add only a concise evidence-backed specialization paragraph. Work snapshot listed the personal site, Zenthos and Shinigami; verify current project names and current availability. Writing already linked MetalOps articles and digital garden; keep original articles on MetalOps and short excerpts here.
+
+For each project, use a consistent case study template:
+
+1. Problem and why it matters.
+2. Constraints and non-goals.
+3. Architecture diagram and system boundaries.
+4. Implementation and trade-offs.
+5. Actual results, measurements and limitations.
+6. What was learned, source code and related writing.
+
+Liruma is a potential case study when public evidence supports it. Do not invent completion, impact or measurements. No confidential work examples.
+
+### Entity graph and cross-platform roles
+
+| Platform | Responsibility |
+| --- | --- |
+| Personal website | Who the engineer is |
+| MetalOps | Technical articles and research |
+| Digital garden | Learning notes |
+| Liruma | Public experiments and projects |
+| GitHub | Source code and evidence |
+| Résumé | Professional experience |
+
+Use stable links and one authoritative copy of articles. Example JSON-LD identity (verify name and IDs against live implementation):
+
+~~~json
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://adrianvillanueva.com/#person",
+  "name": "Adrian Villanueva Martinez",
+  "url": "https://adrianvillanueva.com/"
+}
+~~~
+
+MetalOps BlogPosting author may reference that ID and provide matching author name/URL. ProfilePage may identify this Person as mainEntity if the page qualifies. WebSite on both sites; BreadcrumbList only where real breadcrumbs apply; SoftwareSourceCode for suitable public source-code descriptions. None guarantees enhanced search results.
+
+### Detailed execution backlog
+
+| ID | Priority | Task | Acceptance |
+| --- | --- | --- | --- |
+| AV-01 | P0 investigation | Crawl and index baseline | Canonical host, robots, sitemap and GSC verified |
+| AV-02 | P1 | Project naming and links | Stale names corrected where applicable; old links remain functional |
+| AV-03 | P1 | Homepage positioning | Specific approved copy; key navigation accessible on mobile and desktop |
+| AV-04 | P1 | Metadata per route | All primary pages unique title/description, correct canonical and preview |
+| AV-05 | P1 | About and author entity | Accurate public identity and verified links; schema validates |
+| AV-06 | P1 | Work case studies | At least one meaningful public case study with real evidence and stable URL |
+| AV-07 | P1 | Writing integration | Original URLs, deduplication and graceful feed failure verified |
+| AV-08 | P1 | Résumé | Accessible rendering, valid links and duplication policy confirmed |
+| AV-09 | P2 | Now/contact | Meaningful date, functional accessible contact route, anti-spam tested |
+| AV-10 | P2 | Brand assets | Consistent favicon, typography, social cards and responsive layouts |
+| AV-11 | P2 | Quality gates | Automated route, metadata, links, accessibility and performance checks |
+
+- [ ] Days 1–14: establish index baseline, verify project names and all outbound links.
+- [ ] Days 15–30: refine homepage, About, metadata, structured identity and social previews.
+- [ ] Days 31–60: publish substantive project case study and verify writing synchronization and résumé consistency.
+- [ ] Days 61–90: review branded queries, professional discovery, performance and quality gates.
+
+The original suggested ongoing effort split was MetalOps 70% and personal site 30%, as an optional planning heuristic rather than a measured optimum. Avoid major redesigns on either site unless actual visual review identifies problems.
