@@ -167,3 +167,191 @@ MetalOps BlogPosting author may reference that ID and provide matching author na
 - [ ] Days 61–90: review branded queries, professional discovery, performance and quality gates.
 
 The original suggested ongoing effort split was MetalOps 70% and personal site 30%, as an optional planning heuristic rather than a measured optimum. Avoid major redesigns on either site unless actual visual review identifies problems.
+
+## Expanded implementation report — page-by-page action plan
+
+The priority is professional authority, personal branding and SEO rather than maximizing traffic. Preserve the existing minimalist design. The main opportunity is demonstrating engineering capabilities through public evidence, not simply describing interests. The following is the complete follow-up action plan, consolidated with the earlier audit; overlapping tasks are intentional for this standalone implementation checklist.
+
+### 1. Homepage — high priority
+
+Proposed introduction:
+
+> Adrian Villanueva Martinez
+>
+> Software Engineer · Data Infrastructure · Distributed Systems
+>
+> I build data platforms, infrastructure, and tools that make complex systems easier to operate.
+>
+> I explore infrastructure engineering, reliability and systems programming through independent projects and technical writing.
+
+Primary links: Selected work, Technical writing, Résumé.
+
+- [ ] Improve the main headline and professional positioning.
+- [ ] Make engineering specializations explicit.
+- [ ] Show two or three selected engineering projects.
+- [ ] Display recent MetalOps articles.
+- [ ] Make résumé and contact links prominent.
+- [ ] Optimize homepage title and meta description.
+
+### 2. Work page — very high priority
+
+Show engineering judgment, not just technologies. Three substantial case studies are more useful than twenty superficial project cards.
+
+Example: Liruma — an independent engineering laboratory exploring systems from embedded devices to distributed infrastructure. Candidate topic labels: Rust, embedded, IoT, distributed systems, NixOS (only use labels that reflect actual work).
+
+Case study sections: overview and motivation; architecture and boundaries; engineering decisions, constraints and trade-offs; experiments, benchmarks and actual observations; lessons learned and next steps; source code, documentation and MetalOps articles.
+
+- [ ] Replace outdated Zenthos references with Liruma where applicable.
+- [ ] Create dedicated project detail pages.
+- [ ] Include architecture diagrams and technical decisions.
+- [ ] Document engineering challenges and trade-offs.
+- [ ] Include actual results and lessons learned.
+- [ ] Link projects to GitHub and related MetalOps articles.
+
+### 3. About page — high priority
+
+Retain the existing engineering philosophy and provide public evidence of relevant professional experience. Describe platform ownership, infrastructure design, reliability work and mentorship only where factual and approved for public disclosure. Never publish confidential employer details.
+
+- [ ] Describe professional engineering experience.
+- [ ] Explain data platform and infrastructure expertise.
+- [ ] Retain the existing engineering philosophy.
+- [ ] Introduce MetalOps and independent engineering projects.
+- [ ] Add relevant verified professional profile links.
+
+### 4. Writing page — medium priority
+
+Maintain the separation between personal identity and MetalOps publishing.
+
+- [ ] Automatically synchronize MetalOps article metadata.
+- [ ] Display article descriptions, dates and topics.
+- [ ] Keep original articles canonical on MetalOps.
+- [ ] Handle synchronization failures gracefully.
+- [ ] Link to the digital garden and RSS feeds.
+
+### 5. Résumé page — high priority
+
+Focus on achievements, engineering ownership, architectural decisions and demonstrated impact instead of a long technology inventory.
+
+- [ ] Check consistency between the main website and résumé subdomain.
+- [ ] Highlight engineering ownership and measurable impact without inventing results.
+- [ ] Verify mobile readability.
+- [ ] Provide a downloadable résumé suitable for public distribution.
+- [ ] Resolve duplicate-content risks if identical versions exist.
+
+### 6. Now and Contact pages — low to medium priority
+
+Retain these personal pages without overengineering.
+
+- [ ] Keep the Now page dated and current.
+- [ ] Show active public engineering projects and learning interests.
+- [ ] Make professional contact straightforward.
+- [ ] Check external links and contact functionality.
+
+### 7. SEO improvements
+
+| Page | Proposed title |
+| --- | --- |
+| Home | Adrian Villanueva — Software & Data Platform Engineer |
+| About | About Adrian Villanueva — Software Engineer |
+| Work | Engineering Projects — Adrian Villanueva |
+| Writing | Technical Writing — Adrian Villanueva |
+| Résumé | Adrian Villanueva — Software Engineer Résumé |
+| Now | What I'm Working On — Adrian Villanueva |
+| Contact | Contact Adrian Villanueva |
+| Project | Project Name — Adrian Villanueva |
+
+Proposed homepage description: Software engineer specializing in data infrastructure, developer platforms and distributed systems. Explore my engineering projects and technical writing. Include location only if intentionally public and accurate.
+
+- [ ] Verify robots.txt and XML sitemap.
+- [ ] Configure Google Search Console.
+- [ ] Configure Bing Webmaster Tools.
+- [ ] Validate canonical URLs on every indexable page.
+- [ ] Implement centralized metadata generation.
+- [ ] Implement Person structured data.
+- [ ] Implement WebSite structured data.
+- [ ] Implement ProfilePage structured data where appropriate.
+- [ ] Implement project-specific structured data where appropriate.
+- [ ] Add verified sameAs links to professional profiles.
+- [ ] Generate branded Open Graph images.
+- [ ] Validate favicon and social card previews.
+- [ ] Check internal and external links.
+- [ ] Validate semantic HTML and heading hierarchy.
+- [ ] Measure Core Web Vitals.
+- [ ] Check mobile accessibility.
+- [ ] Add automated SEO regression tests to CI/CD.
+
+Proposed expanded Person JSON-LD, subject to factual verification:
+
+~~~json
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://adrianvillanueva.com/#person",
+  "name": "Adrian Villanueva Martinez",
+  "url": "https://adrianvillanueva.com/",
+  "jobTitle": "Software Engineer",
+  "knowsAbout": [
+    "Data Infrastructure",
+    "Distributed Systems",
+    "Platform Engineering",
+    "Reliability Engineering"
+  ]
+}
+~~~
+
+MetalOps can reference this same identifier in author metadata. This expresses a consistent relationship between identity and technical work; it does not guarantee ranking improvements.
+
+### 8. Personal branding
+
+Position as a software and infrastructure engineer specializing in data platforms and distributed systems, supported by reliability, developer platforms and systems programming. Differentiator: engineering ownership and hands-on experimentation. Personality: curious, pragmatic, independent, technical. Audience: engineers, technical leaders, recruiters and collaborators. Avoid generic full-stack positioning if it does not reflect the desired professional direction.
+
+- [ ] Standardize typography across every page.
+- [ ] Establish reusable design tokens.
+- [ ] Ensure consistent spacing and layout hierarchy.
+- [ ] Maintain a recognizable wordmark or personal logo.
+- [ ] Create consistent social sharing templates.
+- [ ] Improve project architecture diagram presentation.
+- [ ] Validate light and dark themes.
+- [ ] Remove unnecessary decorative components.
+- [ ] Maintain consistent tone of voice across pages.
+
+Preserve the minimalist aesthetic: a carefully maintained engineer's personal space rather than a corporate marketing landing page.
+
+### 9. Engineering ecosystem
+
+| Platform | What it demonstrates |
+| --- | --- |
+| Personal website | Who the engineer is |
+| MetalOps | What the engineer understands |
+| Brain | How the engineer learns |
+| Liruma | What the engineer experiments with |
+| GitHub | What the engineer builds |
+| Résumé | Professional achievements |
+
+Engineering experiments can produce source code, learning notes, original MetalOps articles and personal-site case studies. Link naturally rather than maintaining six independent content strategies or duplicating full articles. The personal site is the professional identity hub.
+
+### 10. Implementation roadmap
+
+Effort estimates are illustrative, subject to inspecting the application source and existing features.
+
+| Period | Estimated effort | Work |
+| --- | --- | --- |
+| Week 1 | 3–5 hours | Verify technical SEO, sharpen homepage copy, update stale project names, check links, configure search monitoring |
+| Week 2 | 3–5 hours | Centralize metadata, structured data, social templates, typography and design consistency |
+| Weeks 3–4 | 6–10 hours | Improve About, create case study template, publish first substantive case study, improve résumé positioning |
+| Month 2 | To estimate | Automate MetalOps synchronization, connect projects and articles, unify identity, implement SEO regression checks |
+| Month 3 onward | Ongoing | Update projects with meaningful progress, publish original engineering work, monitor branded visibility and fix measured regressions |
+
+### Five highest-value priorities
+
+1. Sharpen professional positioning.
+2. Create detailed engineering case studies.
+3. Establish consistent SEO metadata and structured data.
+4. Connect the personal website, MetalOps, Brain and Liruma.
+5. Demonstrate capabilities through original, publicly verifiable engineering work.
+
+Use the 53 task checkboxes in sections 1–8 as the master implementation checklist; leave tasks unchecked until verified. The personal site should mature with engineering experience and become a living record of technical judgment and accomplishments.
+
+### Limitations
+
+This is the expanded follow-up to the earlier Marketing Skills review, not a fresh source-code or visual audit. Items are checks or proposals, not necessarily missing features. The roadmap and positioning are recommendations. No implementation or deployment has been performed. Public-safe adaptation excludes confidential experience details and makes location disclosure optional.
