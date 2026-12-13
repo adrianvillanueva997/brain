@@ -1,0 +1,17 @@
+.git
+.github
+node_modules
+public
+docs
+private
+templates
+.quartz-cache
+quartz/.quartz-cache
+.quartz
+**/.obsidian
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+.DS_Store

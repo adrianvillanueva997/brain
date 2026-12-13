@@ -1,0 +1,23 @@
+services:
+  brain:
+    image: ghcr.io/adrianvillanueva997/brain:latest
+    restart: unless-stopped
+    networks:
+      - proxy
+    labels:
+      - traefik.enable=true
+      - traefik.http.middlewares.brain-redirect-https.redirectscheme.scheme=https
+      - traefik.http.middlewares.brain-redirect-https.redirectscheme.permanent=true
+      - traefik.http.routers.brain-http.middlewares=brain-redirect-https
+      - traefik.http.routers.brain-http.rule=Host(`brain.adrianvillanueva.com`)
+      - traefik.http.routers.brain-http.entrypoints=http
+      - traefik.http.routers.brain-https.rule=Host(`brain.adrianvillanueva.com`)
+      - traefik.http.routers.brain-https.tls.certresolver=letsencrypt
+      - traefik.http.routers.brain-https.tls=true
+      - traefik.http.routers.brain-https.entrypoints=https
+      - traefik.http.services.brain.loadbalancer.server.port=8080
+      - traefik.docker.network=proxy
+
+networks:
+  proxy:
+    external: true
