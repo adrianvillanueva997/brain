@@ -2,7 +2,7 @@ name: Publish brain image
 
 on:
   push:
-    branches: [v4]
+    branches: [main]
     paths:
       - "content/**"
       - "quartz/**"
@@ -32,7 +32,7 @@ concurrency:
 
 jobs:
   publish:
-    if: github.ref == 'refs/heads/v4'
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
