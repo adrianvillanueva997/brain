@@ -55,6 +55,21 @@ afterEach(() => {
 })
 
 describe("quartz sync", () => {
+  test("pulls and pushes the current branch instead of v5", () => {
+    const a = path.join(root, "a")
+    const b = path.join(root, "b")
+    git(a, "checkout", "-q", "-b", "v4")
+    git(a, "push", "-q", "-u", "origin", "v4")
+    git(b, "fetch", "-q", "origin")
+    git(b, "checkout", "-q", "-b", "v4", "origin/v4")
+    fs.writeFileSync(path.join(a, "content", "from-a.md"), "A\n")
+
+    sync(a)
+    sync(b, "--no-push")
+
+    assert.strictEqual(read("b", "content", "from-a.md"), "A\n")
+  })
+
   test("keeps the notes it pulls in, and the local ones", () => {
     fs.writeFileSync(path.join(root, "a", "content", "from-a.md"), "A\n")
     sync(path.join(root, "a"))
