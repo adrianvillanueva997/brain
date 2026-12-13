@@ -35,6 +35,4 @@ When a note does not have an obvious home, put it in the [[inbox]]. A useful not
 3. **Project** — a concrete outcome with current status and next actions
 4. **Study** — notes, questions, and vocabulary from a learning session
 
-## Recently updated
-
-Use the search box or explorer to find recent notes. Quartz's backlinks, tags, and graph show the connections once notes are linked together.
+Quartz's backlinks, tags, and graph show the connections once notes are linked together.
