@@ -1,5 +1,5 @@
 ---
-title: MisCositasYmas — Auditoría previa al lanzamiento, marketing y migración SEO (2026-12-14)
+title: MisCositasYmas — Auditoría de migración web (ES)
 type: project
 status: growing
 tags:
@@ -10,7 +10,7 @@ tags:
   - reports
 ---
 
-# MisCositasYmas — Auditoría previa al lanzamiento, marketing y migración SEO (2026-12-14)
+# MisCositasYmas — Auditoría de migración web (ES)
 
 Versión inglesa completa: [[reports/miscositasymas-prelaunch-audit-2026-12-14-en|English]].
 

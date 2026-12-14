@@ -1,5 +1,5 @@
 ---
-title: MetalOps — Website and Marketing Audit (2026-12-14)
+title: MetalOps — Website & Marketing Audit
 type: project
 status: growing
 tags:
@@ -9,7 +9,7 @@ tags:
   - reports
 ---
 
-# MetalOps — Website and Marketing Audit
+# MetalOps — Website & Marketing Audit
 
 **Assessment date:** 2026-12-14. **Site:** https://metalops.dev/. **Scope:** public-facing positioning, copy, information architecture, editorial quality, SEO, reader conversion, distribution, authority, AI discoverability and measurement. This is the full qualitative report, not an implementation checklist or a claim that changes have shipped.
 
