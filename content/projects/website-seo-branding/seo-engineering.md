@@ -9,38 +9,38 @@ tags:
 
 # Shared SEO engineering checklist
 
-Reusable checks for Tecnofreak, MetalOps and the personal website. Adapt to each repository; do not introduce a shared service unless justified.
+Implementation specification; track completion in [[projects/website-seo-branding/backlog|the backlog]]. Reusable checks for Tecnofreak, MetalOps and the personal website. Adapt to each repository; do not introduce a shared service unless justified.
 
 ## Baseline and evidence
-- [ ] Record date, deployment revision, tested URL, HTTP response and evidence.
-- [ ] Fetch raw HTML and headers using cache-control and a unique query when safe; check Age/ETag and deployment markers. A cache-busting query alone does not prove origin freshness.
-- [ ] Crawl representative homepage, article, category, author, project, pagination and 404 routes.
-- [ ] Export Search Console impressions, clicks, CTR, queries, landing pages and indexing coverage; compare equivalent periods.
-- [ ] Use PageSpeed Insights/Lighthouse and real-user CrUX where available; distinguish lab vs field metrics.
+- Record date, deployment revision, tested URL, HTTP response and evidence.
+- Fetch raw HTML and headers using cache-control and a unique query when safe; check Age/ETag and deployment markers. A cache-busting query alone does not prove origin freshness.
+- Crawl representative homepage, article, category, author, project, pagination and 404 routes.
+- Export Search Console impressions, clicks, CTR, queries, landing pages and indexing coverage; compare equivalent periods.
+- Use PageSpeed Insights/Lighthouse and real-user CrUX where available; distinguish lab vs field metrics.
 
 ## Technical SEO
-- [ ] Canonical HTTPS host, valid permanent redirects, meaningful HTTP statuses.
-- [ ] XML sitemap includes only intended canonical indexable URLs and accurate lastmod.
-- [ ] Robots directives match indexability policy. Access-control staging; do not rely on robots.txt to remove indexed pages.
-- [ ] Unique descriptive titles, descriptions, semantic headings, language, accessible content and internal links.
-- [ ] Handle thin archives, pagination and filters intentionally; avoid redirect/canonical blanket rules.
-- [ ] Validate structured data against visible content using Schema.org and Google tools; no fabricated ratings or credentials.
-- [ ] Preserve public URL equity and test old-to-new mappings before deployment.
-- [ ] RSS valid with stable IDs and canonical URLs.
+- Canonical HTTPS host, valid permanent redirects, meaningful HTTP statuses.
+- XML sitemap includes only intended canonical indexable URLs and accurate lastmod.
+- Robots directives match indexability policy. Access-control staging; do not rely on robots.txt to remove indexed pages.
+- Unique descriptive titles, descriptions, semantic headings, language, accessible content and internal links.
+- Handle thin archives, pagination and filters intentionally; avoid redirect/canonical blanket rules.
+- Validate structured data against visible content using Schema.org and Google tools; no fabricated ratings or credentials.
+- Preserve public URL equity and test old-to-new mappings before deployment.
+- RSS valid with stable IDs and canonical URLs.
 
 ## Brand and page templates
-- [ ] Define logo usage, favicon variants, semantic colors, typography, spacing and responsive components.
-- [ ] Distinct identity for each site; consistent author identity where genuine.
-- [ ] Provide OG images (1200 × 630 is a practical default), title, description, image alt and social preview validation.
-- [ ] Accessible contrast, focus states, keyboard operation and readable layouts.
-- [ ] Publisher/author links, genuine trust signals and stable entity identifiers.
+- Define logo usage, favicon variants, semantic colors, typography, spacing and responsive components.
+- Distinct identity for each site; consistent author identity where genuine.
+- Provide OG images (1200 × 630 is a practical default), title, description, image alt and social preview validation.
+- Accessible contrast, focus states, keyboard operation and readable layouts.
+- Publisher/author links, genuine trust signals and stable entity identifiers.
 
 ## Performance and release gates
-- [ ] Aim for field p75 LCP ≤2.5s, INP ≤200ms, CLS ≤0.1 where sufficient data exists.
-- [ ] Optimize responsive images, dimensions, fonts, scripts, caching and rendering.
-- [ ] CI: verify canonical, metadata, robots, sitemap, structured data, redirects, internal links and key page rendering.
-- [ ] Add accessibility and lab performance regression budgets; prevent production deployment of noindex mistakes.
-- [ ] Test rollback and preserve existing URLs; review before production deployment.
+- Aim for field p75 LCP ≤2.5s, INP ≤200ms, CLS ≤0.1 where sufficient data exists.
+- Optimize responsive images, dimensions, fonts, scripts, caching and rendering.
+- CI: verify canonical, metadata, robots, sitemap, structured data, redirects, internal links and key page rendering.
+- Add accessibility and lab performance regression budgets; prevent production deployment of noindex mistakes.
+- Test rollback and preserve existing URLs; review before production deployment.
 
 ## Ongoing review
 
@@ -67,14 +67,14 @@ For each task record ID, affected URL/template/file, current behavior, expected 
 
 ### Central SEO module contract
 
-- [ ] Define typed page input: title, description, canonical path, language, index policy, image, authors, dates, content type, breadcrumbs and optional override.
-- [ ] Resolve absolute canonical and image URLs against validated production origin; avoid request-host injection.
-- [ ] Render metadata server-side in initial HTML; test title suffix and escaping; avoid duplicated tags.
-- [ ] Derive sitemap from the same route inventory and index policy; exclude redirects, errors, private and noindex pages.
-- [ ] Generate JSON-LD using safe serialization; schema matches content, date semantics, author and publisher.
-- [ ] Allow editorial overrides without silently allowing invalid canonical targets.
-- [ ] Ensure staging cannot accidentally inherit public production indexing policy.
-- [ ] Validate social images, alt text, MIME, dimensions and absolute URLs; use fallback when rendering fails.
+- Define typed page input: title, description, canonical path, language, index policy, image, authors, dates, content type, breadcrumbs and optional override.
+- Resolve absolute canonical and image URLs against validated production origin; avoid request-host injection.
+- Render metadata server-side in initial HTML; test title suffix and escaping; avoid duplicated tags.
+- Derive sitemap from the same route inventory and index policy; exclude redirects, errors, private and noindex pages.
+- Generate JSON-LD using safe serialization; schema matches content, date semantics, author and publisher.
+- Allow editorial overrides without silently allowing invalid canonical targets.
+- Ensure staging cannot accidentally inherit public production indexing policy.
+- Validate social images, alt text, MIME, dimensions and absolute URLs; use fallback when rendering fails.
 
 ### Verification matrix
 
@@ -94,23 +94,23 @@ For each task record ID, affected URL/template/file, current behavior, expected 
 
 ### Branding engineering
 
-- [ ] Audit current screenshots at representative mobile and desktop sizes before proposing changes.
-- [ ] Inventory logos, wordmarks, icons, fonts, color tokens, spacing, buttons, cards, links, nav, footer and article components.
-- [ ] Define semantic tokens with accessibility tests across supported themes; ensure recognizable favicon.
-- [ ] Build separate social templates for Tecnofreak (editorial), MetalOps (technical), and personal site (professional).
-- [ ] Keep page copy and brand assets configurable; obtain stakeholder approval on Tecnofreak editorial identity.
-- [ ] Test image generation for long titles, accented Spanish, missing imagery, overflow and fallbacks.
-- [ ] Avoid new dependencies and heavy animations unless justified; compare performance before/after.
+- Audit current screenshots at representative mobile and desktop sizes before proposing changes.
+- Inventory logos, wordmarks, icons, fonts, color tokens, spacing, buttons, cards, links, nav, footer and article components.
+- Define semantic tokens with accessibility tests across supported themes; ensure recognizable favicon.
+- Build separate social templates for Tecnofreak (editorial), MetalOps (technical), and personal site (professional).
+- Keep page copy and brand assets configurable; obtain stakeholder approval on Tecnofreak editorial identity.
+- Test image generation for long titles, accented Spanish, missing imagery, overflow and fallbacks.
+- Avoid new dependencies and heavy animations unless justified; compare performance before/after.
 
 ### Search measurement and AI discoverability
 
-- [ ] Verify Google Search Console domain ownership and sitemap submission; optionally Bing Webmaster Tools.
-- [ ] Compare branded vs non-branded impressions and clicks by site and page type; record CTR and indexing exclusions.
-- [ ] Segment changes by release date and compare equivalent periods; control for seasonality and low-volume uncertainty.
-- [ ] Measure actual reading, internal discovery, subscriptions/contact where appropriate and consent permits.
-- [ ] Use semantic HTML, accessible textual content, clear entities, accurate author/source information and stable URLs for search and AI discoverability.
-- [ ] Do not prioritize experimental AI-specific files or unproven ranking tactics above established SEO.
-- [ ] For Tecnofreak, verify current official requirements for Google News/Discover and relevant article features; never promise inclusion.
+- Verify Google Search Console domain ownership and sitemap submission; optionally Bing Webmaster Tools.
+- Compare branded vs non-branded impressions and clicks by site and page type; record CTR and indexing exclusions.
+- Segment changes by release date and compare equivalent periods; control for seasonality and low-volume uncertainty.
+- Measure actual reading, internal discovery, subscriptions/contact where appropriate and consent permits.
+- Use semantic HTML, accessible textual content, clear entities, accurate author/source information and stable URLs for search and AI discoverability.
+- Do not prioritize experimental AI-specific files or unproven ranking tactics above established SEO.
+- For Tecnofreak, verify current official requirements for Google News/Discover and relevant article features; never promise inclusion.
 
 ### Codex implementation workflow
 
