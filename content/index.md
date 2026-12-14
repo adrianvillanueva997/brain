@@ -13,6 +13,7 @@ This is my working memory: things I am learning, building, and trying to underst
 2. [[knowledge|Knowledge]]
 3. [[projects|Projects]]
 4. [[learning|Learning]]
+5. [[reports/index|Reports]]
 
 ## Learning
 
