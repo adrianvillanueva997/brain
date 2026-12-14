@@ -1,15 +1,15 @@
 ---
-title: MetalOps — Source Code, Technical SEO and Publishing Architecture Audit (2026-12-14)
+title: MetalOps — Technical SEO & Publishing Audit
 type: project
 status: growing
 tags: [metalops, reports, seo, marketing, architecture]
 ---
 
-# MetalOps — Source Code, Technical SEO and Publishing Architecture Audit
+# MetalOps — Technical SEO & Publishing Audit
 
 **Reviewed:** 2026-12-14 · [metalops-dev/web @ 8b6c6c21aecf](https://github.com/metalops-dev/web/commit/8b6c6c21aecf6062ebabddc407aa7757cbfd3196).
 
-**Companion report:** [[reports/metalops-marketing-audit-2026-12-14|MetalOps — Website and Marketing Audit]]. This is a standalone source-grounded follow-up, not a replacement or modification of that report.
+**Companion report:** [[reports/metalops-marketing-audit-2026-12-14|MetalOps — Website & Marketing Audit]]. This is a standalone source-grounded follow-up, not a replacement or modification of that report.
 
 ## 1. Executive assessment
 

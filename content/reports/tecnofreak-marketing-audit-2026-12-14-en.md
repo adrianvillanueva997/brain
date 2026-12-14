@@ -1,5 +1,5 @@
 ---
-title: Tecnofreak — Website, SEO and Affiliate Marketing Audit (2026-12-14)
+title: Tecnofreak — Website & Affiliate Audit (EN)
 type: project
 status: growing
 tags:
@@ -9,7 +9,7 @@ tags:
   - reports
 ---
 
-# Tecnofreak — Website, SEO and Affiliate Marketing Audit (2026-12-14)
+# Tecnofreak — Website & Affiliate Audit (EN)
 
 Public-source assessment. Full Spanish equivalent: [[reports/tecnofreak-marketing-audit-2026-12-14-es|Español]].
 
