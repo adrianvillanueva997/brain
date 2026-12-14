@@ -1,5 +1,5 @@
 ---
-title: Adrian Villanueva — Personal Website and Professional Positioning Audit (2026-12-14)
+title: Adrian Villanueva — Portfolio Audit
 type: project
 status: growing
 tags:
@@ -9,7 +9,7 @@ tags:
   - reports
 ---
 
-# Personal Website and Professional Positioning Audit
+# Adrian Villanueva — Portfolio Audit
 
 **Date:** 2026-12-14  
 **Subject:** https://adrianvillanueva.com/  

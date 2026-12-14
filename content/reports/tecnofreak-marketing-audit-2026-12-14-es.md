@@ -1,5 +1,5 @@
 ---
-title: Tecnofreak — Auditoría web, SEO y marketing de afiliación (2026-12-14)
+title: Tecnofreak — Auditoría web y afiliación (ES)
 type: project
 status: growing
 tags:
@@ -9,7 +9,7 @@ tags:
   - reports
 ---
 
-# Tecnofreak — Auditoría web, SEO y marketing de afiliación (2026-12-14)
+# Tecnofreak — Auditoría web y afiliación (ES)
 
 Evaluación de fuentes públicas. Versión inglesa completa: [[reports/tecnofreak-marketing-audit-2026-12-14-en|English]].
 
